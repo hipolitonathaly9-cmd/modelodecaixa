@@ -1,0 +1,17 @@
+.borda{
+    border: solid 2px rgb(104, 150, 202);
+    margin:  50px 75px 50px 100px;
+}
+.borda1{
+    border: dashed 2px rgb(158, 28, 28);
+    margin-top: 100px; 
+    padding: 15px 25px;
+
+}
+.borda2{
+    border: dotted 2px rgb(51, 173, 51);
+    margin-left: 50px;
+    padding-top: 50px;
+    margin-bottom: 50px;
+}
+
